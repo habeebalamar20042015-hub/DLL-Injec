@@ -31,12 +31,7 @@
 - `psutil` (`pip install psutil`)
 - `tkinter` (usually included with Python)
 
-### Installation
-```bash
-git clone https://github.com/habeebalamar20042015-hub/DLL-Injec.git
-cd DLL-Injec
-pip install psutil
-```
+
 
 ### GUI Mode
 ```bash
